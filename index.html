@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 🌹</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<!-- BACKGROUND LAYERS -->
+<div class="gradient-layer"></div>
+<canvas id="particles"></canvas>
+<div class="roses"></div>
+
+<!-- MAIN GLASS CARD -->
+<div class="card hidden" id="card">
+  <h1 class="glow">Happy Rose Day 🌹</h1>
+  <p id="typing"></p>
+
+  <div class="envelope" onclick="openLetter()">
+    💌
+  </div>
+
+  <div class="letter hidden" id="letter">
+    <p id="customText"></p>
+    <button onclick="share()">Share Love 💖</button>
+  </div>
+</div>
+
+<button class="start-btn" onclick="startExperience()">Start the Surprise ✨</button>
+
+<script src="script.js"></script>
+</body>
+</html>

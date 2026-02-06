@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: black;
+  color: white;
+}
+
+/* Gradient depth */
+.gradient-layer {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #2b0033, #000);
+  z-index: 1;
+}
+
+/* Particles */
+#particles {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+}
+
+/* Falling roses */
+.roses span {
+  position: fixed;
+  top: -10%;
+  animation: fall linear infinite;
+  z-index: 3;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+/* Glass card */
+.card {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 90%;
+  max-width: 350px;
+  height: 520px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 25px;
+  text-align: center;
+  z-index: 5;
+  box-shadow: 0 0 40px rgba(255,20,147,0.4);
+}
+
+.hidden {
+  display: none;
+}
+
+.glow {
+  text-shadow: 0 0 20px hotpink;
+  margin-bottom: 15px;
+}
+
+#typing {
+  min-height: 70px;
+  font-size: 1rem;
+}
+
+/* Envelope */
+.envelope {
+  font-size: 3rem;
+  margin-top: 20px;
+  animation: bounce 1.8s infinite;
+  cursor: pointer;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-10px); }
+}
+
+/* Letter */
+.letter {
+  margin-top: 20px;
+  animation: fadeIn 1.5s ease;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(45deg, crimson, hotpink);
+  color: white;
+  cursor: pointer;
+}
+
+.start-btn {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  padding: 14px 30px;
+  border-radius: 30px;
+  background: hotpink;
+  border: none;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
